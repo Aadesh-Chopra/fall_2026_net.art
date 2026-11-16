@@ -1,0 +1,31 @@
+body {
+  background-color: #1b2a41;
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background-color 1s;
+}
+
+button {
+  background-color: #324a5f;
+  color: #cccccc;
+  border: none;
+  padding: 15px 30px;
+  font-size: 18px;
+  font-family: Arial, sans-serif;
+  cursor: pointer;
+}
+
+body.warm {
+  background-color: #ff9f1c;
+}
+
+body.warm button {
+  background-color: #e71d36;
+  color: white;
+  font-family: "Comic Sans MS", cursive;
+  font-size: 28px;
+  border-radius: 40px;
+}
